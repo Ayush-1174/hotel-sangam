@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Sangam",
+  "description": "Professional 3-star hotel and restaurant website for Hotel Sangam (हॉटेल संगम) located on Pune-Bangalore Road, Malkapur, Maharashtra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
